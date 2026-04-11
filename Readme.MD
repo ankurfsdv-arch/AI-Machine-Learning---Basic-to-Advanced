@@ -352,5 +352,17 @@ Python  ──►  Mathematics  ──►  Machine Learning  ──►  Deep Lea
 
 ---
 
+## 👤 Author
+ 
+**Ankur Yadav**
+ 
+| | |
+|---|---|
+| 📧 Email | [ankurcse437@gmail.com](mailto:ankurcse437@gmail.com) |
+ 
+---
+ 
+*If you found this roadmap helpful, consider giving it a ⭐ on GitHub!*
+
 > **"An expert is a beginner who never quit."**  
 > _Consistency beats talent. Start today, stay consistent._
